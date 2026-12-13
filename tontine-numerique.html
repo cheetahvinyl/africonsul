@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La tontine devient numérique · Africonsul</title>
+<meta name="description" content="Djangui, chama, equb, ajo : comment l'épargne tournante africaine passe sur téléphone, quels outils existent, qui tient l'argent et ce qui peut mal tourner. Fiche vérifiée le 13 décembre 2026.">
+<meta property="og:title" content="La tontine devient numérique">
+<meta property="og:description" content="Une pratique ancienne, de nouveaux outils pour la tenir à distance.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://africonsul.com/tontine-numerique">
+<link rel="canonical" href="https://africonsul.com/tontine-numerique">
+<link rel="alternate" hreflang="fr" href="https://africonsul.com/tontine-numerique">
+<link rel="alternate" hreflang="en" href="https://africonsul.com/en/digital-tontine">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 160'%3E%3Cpath d='M22 146 L80 22 L138 146' fill='none' stroke='%23111111' stroke-width='28' stroke-miterlimit='8'/%3E%3Ccircle cx='80' cy='120' r='16' fill='%23E3A21A'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,800;125,900&family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#111111;--muted:#555555;--ochre:#E3A21A;--rust:#C4502A;--green:#1C4630;--deep:#143424;--cream:#F3E6C8;--blue:#2F6F8F;--link:#A33F1F;--line:#DDDDDD}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--ink);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;font-size:16px;line-height:1.5}
+a{color:inherit}
+.wrap{max-width:1280px;margin:0 auto}
+.display{font-family:Archivo,"Arial Black",Impact,sans-serif;font-stretch:125%;font-weight:900;text-transform:uppercase;letter-spacing:-.01em}
+.serif{font-family:"Source Serif 4",Georgia,serif}
+.label{font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 32px;padding:20px 40px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand span{font-size:22px}
+nav{display:flex;flex-wrap:wrap;gap:4px 24px;font-weight:500}
+nav a{padding:12px 0;text-decoration:none}
+nav a:hover,.brand:hover{color:var(--link)}
+.lang{font-weight:600;border:1.5px solid var(--ink);padding:4px 9px !important;font-size:13px;align-self:center}
+.strip{display:grid;grid-template-columns:repeat(4,1fr);height:6px}
+.top{padding:56px 40px 40px;border-bottom:8px solid var(--ochre)}
+.top{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:28px 48px}
+.top>div{flex:1 1 420px;min-width:0;max-width:860px}
+.top figure{flex:0 1 300px;margin:0}
+.top img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%}
+@media (max-width:760px){.top figure{flex:1 1 100%}.top img{aspect-ratio:3/2;object-position:50% 38%}}
+.tag{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;background:var(--ochre);color:var(--ink);padding:4px 8px}
+h1{margin:18px 0 20px;font-size:clamp(28px,4.6vw,48px);line-height:1.05;text-wrap:balance}
+.meta{display:flex;flex-wrap:wrap;gap:4px 24px;font-size:14px;color:var(--muted)}
+.body{display:flex;flex-wrap:wrap;gap:40px 64px;padding:48px 40px 64px}
+article{flex:1 1 560px;min-width:0;max-width:760px;font-family:"Source Serif 4",Georgia,serif;font-size:19px;line-height:1.6}
+article p{margin:0 0 18px}
+article a{color:var(--link)}
+article h2{margin:44px 0 16px;font-family:Archivo,"Arial Black",sans-serif;font-stretch:125%;font-weight:900;text-transform:uppercase;font-size:22px;line-height:1.15}
+article h3{margin:28px 0 8px;font-family:Inter,sans-serif;font-size:17px;font-weight:600}
+.short{margin:0 0 8px;padding:0;list-style:none;border-top:2px solid var(--ink)}
+.short li{padding:14px 0;border-bottom:1px solid var(--line)}
+.short b{font-family:Inter,sans-serif;font-size:13px;letter-spacing:.06em;text-transform:uppercase;display:block;margin-bottom:2px}
+article ul.plain{margin:0 0 18px;padding-left:22px}
+article ul.plain li{margin-bottom:8px}
+.tablewrap{overflow-x:auto;margin:0 0 12px;border-top:2px solid var(--ink)}
+table{border-collapse:collapse;width:100%;min-width:620px;font-family:Inter,sans-serif;font-size:14.5px;line-height:1.4}
+th,td{text-align:left;vertical-align:top;padding:12px 14px 12px 0;border-bottom:1px solid var(--line)}
+th{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:600}
+td:first-child{font-weight:600;white-space:nowrap}
+.st{display:inline-block;font-size:12px;font-weight:600;padding:2px 7px;white-space:nowrap}
+.ok{background:#E4EFE7;color:#143424}.off{background:#F6E1D9;color:#7A2A12}.chk{background:#F3E6C8;color:#5A4208}
+.pays{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:0 32px;margin:0 0 12px;border-top:2px solid var(--ink)}
+.pays section{padding:18px 0 14px;border-bottom:1px solid var(--line)}
+.pays h3{display:flex;align-items:center;gap:10px;margin:0 0 10px;font-family:Archivo,"Arial Black",sans-serif;font-stretch:125%;font-weight:800;text-transform:uppercase;font-size:17px}
+.pays h3 img{flex:none;width:28px;height:21px;border:1px solid var(--line)}
+.pays dl{margin:0;font-size:16.5px;line-height:1.5}
+.pays dt{font-family:Inter,sans-serif;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-top:10px}
+.pays dd{margin:2px 0 0}
+.hi{display:flex;align-items:center;gap:14px}
+.ico{flex:none;width:34px;height:34px}
+h3.hi .ico{width:30px;height:30px}
+.note{font-family:Inter,sans-serif;font-size:14px;color:var(--muted);margin:0 0 18px}
+.warn{margin:24px 0;padding:20px 22px;background:var(--cream);border-left:8px solid var(--rust);font-size:17.5px}
+.warn p:last-child{margin:0}
+aside{flex:0 1 300px;min-width:240px;font-size:14.5px}
+aside section{border-top:2px solid var(--ink);padding:14px 0 26px}
+aside h2{margin:0 0 10px;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+aside p{margin:0 0 10px}
+aside ol{margin:0;padding-left:18px}
+aside li{margin-bottom:8px;overflow-wrap:anywhere}
+aside a{color:var(--link)}
+footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 32px;padding:24px 40px;background:var(--deep);color:var(--cream);font-size:14px}
+footer a{color:var(--cream)}
+@media (max-width:600px){header,.top,.body,footer{padding-left:20px;padding-right:20px}.top{padding-top:36px}article{font-size:18px}}
+.top{border-bottom-color:var(--blue)}
+.tag{background:var(--blue);color:#fff}
+</style>
+<script src="/consent.js" defer></script>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+<a class="brand" href="/" aria-label="Africonsul, accueil">
+<svg aria-hidden="true" width="34" height="34" viewBox="0 0 160 160"><path d="M22 146 L80 22 L138 146" fill="none" stroke="#111111" stroke-width="28" stroke-miterlimit="8"/><circle cx="80" cy="120" r="16" fill="#E3A21A"/></svg>
+<span class="display">Africonsul</span>
+</a>
+<nav aria-label="Navigation">
+<a href="/#rubriques">Rubriques</a>
+<a href="/#fiches">Fiches</a>
+<a href="/#apropos">À propos</a>
+<a class="lang" href="/en/digital-tontine" lang="en" hreflang="en" aria-label="English version">EN</a>
+</nav>
+</header>
+
+<div class="strip" aria-hidden="true"><div style="background:#E3A21A"></div><div style="background:#C4502A"></div><div style="background:#1C4630"></div><div style="background:#2F6F8F"></div></div>
+
+<main>
+<div class="top">
+<div>
+<span class="tag">Innovation · Fiche n° 3</span>
+<h1 class="display">La tontine devient numérique</h1>
+<div class="meta"><span>Vérifiée le 13 décembre 2026</span><span>Lecture : 7 minutes</span><span>Aucun lien rémunéré</span></div>
+</div>
+</div>
+
+<div class="body">
+<article>
+
+<ul class="short">
+<li><b>La réponse courte</b>La tontine, épargne tournante entre proches, passe sur téléphone dans plusieurs pays d'Afrique. Les outils ne se ressemblent pas : certains tiennent seulement les comptes, d'autres gardent l'argent du groupe.</li>
+<li><b>Ce que ça change vraiment</b>On peut suivre une tontine et y cotiser sans être dans la pièce. Pour la diaspora, c'est la possibilité de rester dans le groupe familial ou associatif à distance.</li>
+<li><b>Le piège principal</b>L'appli ne remplace pas la confiance. Une tontine en ligne entre inconnus reste une tontine entre inconnus, et des épargnants y ont perdu leur argent.</li>
+</ul>
+
+<h2 class="hi"><svg class="ico" aria-hidden="true" viewBox="0 0 48 48" fill="none" stroke="#111111" stroke-width="5" stroke-miterlimit="8"><circle cx="24" cy="24" r="15.5"/><circle cx="24" cy="8.5" r="5" fill="#E3A21A" stroke="none"/></svg><span>Comment marche une tontine</span></h2>
+<p>Un groupe de personnes verse la même somme à dates fixes. À chaque tour, l'un des membres reçoit la totalité du pot, jusqu'à ce que chacun ait eu son tour. Personne ne gagne ni ne perd : c'est une épargne pour ceux qui reçoivent en dernier, un crédit sans intérêt pour ceux qui reçoivent en premier.</p>
+<p>La pratique existe sous des noms différents d'un pays à l'autre : njangi ou djangui au Cameroun, chama au Kenya, equb en Éthiopie, ajo, esusu ou adashe au Nigeria. Selon le fondateur d'une ONG camerounaise cité par l'AFP, la tontine « remplace la banque » pour toute une économie informelle. Elle repose sur une seule chose : la confiance entre les membres.</p>
+
+<h2>Les trois familles d'outils</h2>
+
+<h3 class="hi"><svg class="ico" aria-hidden="true" viewBox="0 0 48 48" fill="none" stroke="#111111" stroke-width="5" stroke-miterlimit="8"><path d="M5.5 8.5H42.5V40.5H5.5Z"/><path d="M5.5 19H42.5M18 19V40.5"/><circle cx="30" cy="30" r="4" fill="#E3A21A" stroke="none"/></svg><span>1. Les applis qui tiennent les comptes</span></h3>
+<p>Elles remplacent le cahier du trésorier : qui a cotisé, qui doit recevoir, à quelle date. Les membres paient entre eux par mobile money, en espèces ou par virement, et l'appli enregistre. Djangui, née au Cameroun en 2016, se présente ainsi : elle affirme ne jamais détenir l'argent et ne prendre aucune commission.</p>
+<p>Au Kenya, Chamasoft joue ce rôle de tenue de comptes pour les chamas, avec un portefeuille en ligne relié à M-PESA.</p>
+
+<h3 class="hi"><svg class="ico" aria-hidden="true" viewBox="0 0 48 48" fill="none" stroke="#111111" stroke-width="5" stroke-miterlimit="8"><path d="M4.5 12.5H43.5V39.5H4.5Z"/><path d="M4.5 21H43.5"/><circle cx="34" cy="30" r="4" fill="#E3A21A" stroke="none"/></svg><span>2. Les comptes de groupe</span></h3>
+<p>Ici, c'est un opérateur ou une banque qui ouvre un compte au nom du groupe. Safaricom propose le M-PESA Chama Account, qui permet à un groupe de collecter ses fonds et peut contenir jusqu'à 100 millions de shillings. La banque KCB propose KCB Chama, accessible par un code court : cotiser, épargner, emprunter, avec validation des prêts par les responsables du groupe.</p>
+<p>Le même principe existe ailleurs sous d'autres noms : Vodafone cite M-Koba en Tanzanie et Xitique au Mozambique parmi les produits d'épargne de groupe de M-PESA.</p>
+
+<h3 class="hi"><svg class="ico" aria-hidden="true" viewBox="0 0 48 48" fill="none" stroke="#111111" stroke-width="5" stroke-miterlimit="8"><rect x="13" y="4.5" width="22" height="39"/><path d="M19.5 14H28.5M19.5 22H28.5"/><circle cx="24" cy="33" r="4" fill="#E3A21A" stroke="none"/></svg><span>3. Les applis qui organisent tout</span></h3>
+<p>Elles créent le groupe, encaissent les cotisations et versent le pot. Au Nigeria, AjoMoney permet de créer ou de rejoindre un groupe d'épargne tournante, à un rythme quotidien, hebdomadaire ou mensuel. En Éthiopie, eQub a lancé son appli en 2021, puis s'est associée à Awash Bank en 2024 ; une autre appli, Digital Equb, organise le tirage au sort de l'ordre de passage en direct.</p>
+<p>C'est la formule la plus commode, et celle qui demande le plus de vérifications : l'argent passe par l'entreprise.</p>
+
+<h2 class="hi"><svg class="ico" aria-hidden="true" viewBox="0 0 48 48" fill="none" stroke="#111111" stroke-width="5" stroke-miterlimit="8"><path d="M24 44L10.5 23A14.5 14.5 0 1 1 37.5 23Z"/><circle cx="24" cy="18" r="4.5" fill="#E3A21A" stroke="none"/></svg><span>Pays par pays</span></h2>
+<p>Quatre pays pour lesquels nous avons des informations vérifiées, au même format.</p>
+<div class="pays">
+<section><h3><img src="/images/flags/cm.svg" width="28" height="21" alt="">Cameroun</h3><dl><dt>Le nom local</dt><dd>Njangi ou djangui.</dd><dt>Les outils</dt><dd>Djangui, appli de tenue de comptes ouverte à la diaspora ; la banque Afriland First Bank propose aussi de « tontiner », selon l'AFP.</dd><dt>À surveiller</dt><dd>L'AFP rapporte le cas d'un fonctionnaire qui a perdu plus d'un million de francs CFA dans une tontine en ligne.</dd></dl></section>
+<section><h3><img src="/images/flags/ke.svg" width="28" height="21" alt="">Kenya</h3><dl><dt>Le nom local</dt><dd>Chama.</dd><dt>Les outils</dt><dd>Le compte de groupe M-PESA Chama Account, KCB Chama côté banque, Chamasoft pour la tenue de comptes.</dd><dt>À surveiller</dt><dd>Dans le compte M-PESA, c'est le représentant du groupe qui transfère les fonds : bien choisir qui tient ce rôle.</dd></dl></section>
+<section><h3><img src="/images/flags/ng.svg" width="28" height="21" alt="">Nigeria</h3><dl><dt>Le nom local</dt><dd>Ajo, esusu, adashe.</dd><dt>Les outils</dt><dd>AjoMoney pour les groupes tournants ; l'entreprise a été rachetée par Rank, qui a lancé ses « Money Circles ».</dd><dt>À surveiller</dt><dd>Un marché très actif où les offres se multiplient : vérifier qui est derrière l'appli avant de verser.</dd></dl></section>
+<section><h3><img src="/images/flags/et.svg" width="28" height="21" alt="">Éthiopie</h3><dl><dt>Le nom local</dt><dd>Equb.</dd><dt>Les outils</dt><dd>eQub, associée à Awash Bank, et Digital Equb, avec tirage au sort en direct.</dd><dt>À surveiller</dt><dd>Ces applis sont pensées pour un usage sur place ; nous n'avons pas vérifié ce qui fonctionne depuis l'étranger.</dd></dl></section>
+</div>
+
+<h2 class="hi"><svg class="ico" aria-hidden="true" viewBox="0 0 48 48" fill="none" stroke="#111111" stroke-width="5" stroke-miterlimit="8"><path d="M17 11H44M17 24H44M17 37H44"/><circle cx="7" cy="11" r="3.5" fill="#111111" stroke="none"/><circle cx="7" cy="24" r="3.5" fill="#111111" stroke="none"/><circle cx="7" cy="37" r="4" fill="#E3A21A" stroke="none"/></svg><span>Les outils cités</span></h2>
+<div class="tablewrap">
+<table>
+<thead><tr><th>Outil</th><th>Pays</th><th>Ce qu'il fait</th><th>Qui tient l'argent</th></tr></thead>
+<tbody>
+<tr><td>Djangui</td><td>Cameroun et diaspora</td><td>Tenue de comptes, rappels, suivi des tours</td><td>Les membres, selon l'appli</td></tr>
+<tr><td>Chamasoft</td><td>Kenya</td><td>Tenue de comptes, portefeuille relié à M-PESA</td><td>Non vérifié</td></tr>
+<tr><td>M-PESA Chama Account</td><td>Kenya</td><td>Compte de collecte pour un groupe</td><td>Safaricom, puis la banque du groupe</td></tr>
+<tr><td>KCB Chama</td><td>Kenya</td><td>Cotiser, épargner, emprunter en groupe</td><td>La banque KCB</td></tr>
+<tr><td>AjoMoney</td><td>Nigeria</td><td>Groupes tournants et épargne personnelle</td><td>L'appli, d'après sa présentation</td></tr>
+<tr><td>eQub</td><td>Éthiopie</td><td>Equb en ligne, avec Awash Bank</td><td>Non vérifié</td></tr>
+<tr><td>Digital Equb</td><td>Éthiopie</td><td>Equb en ligne, tirage au sort en direct</td><td>Non vérifié</td></tr>
+</tbody>
+</table>
+</div>
+<p class="note">Informations tirées des pages des services et de la presse, relevées le 13 décembre 2026. Nous n'avons testé aucun de ces outils. « Non vérifié » signifie que la source consultée ne le précise pas.</p>
+
+<h2 class="hi"><svg class="ico" aria-hidden="true" viewBox="0 0 48 48" fill="none" stroke="#111111" stroke-width="5" stroke-miterlimit="8"><path d="M10.5 4.5H29L37.5 13V43.5H10.5Z"/><path d="M17 21H31M17 29H31"/><circle cx="19.5" cy="37" r="3.5" fill="#E3A21A" stroke="none"/></svg><span>Avant de rejoindre une tontine en ligne</span></h2>
+<ul class="plain">
+<li><strong>Savoir qui tient l'argent.</strong> L'appli, une banque, un opérateur, ou les membres entre eux ? C'est la première question, et elle doit avoir une réponse écrite.</li>
+<li><strong>Connaître les autres membres.</strong> Une tontine fonctionne parce qu'on sait où trouver celui qui ne paie pas. En ligne, ce lien n'existe pas tout seul.</li>
+<li><strong>Lire les règles avant le premier versement.</strong> Montant, rythme, ordre de passage, et ce qui se passe si quelqu'un ne cotise pas.</li>
+<li><strong>Garder une trace de chaque versement.</strong> Les reçus du mobile money ou de l'appli, conservés hors de l'appli.</li>
+<li><strong>Depuis l'étranger, vérifier le moyen de paiement.</strong> Certains outils supposent un compte mobile money local.</li>
+</ul>
+
+<h2 class="hi"><svg class="ico" aria-hidden="true" viewBox="0 0 48 48" fill="none" stroke="#111111" stroke-width="5" stroke-miterlimit="8"><path d="M24 7L43 41.5H5Z"/><path d="M24 18V29"/><circle cx="24" cy="35" r="3.5" fill="#E3A21A" stroke="none"/></svg><span>Ce qui peut mal tourner</span></h2>
+<div class="warn">
+<p><strong>L'argent peut disparaître.</strong> L'AFP a recueilli en 2024 le témoignage d'un fonctionnaire camerounais qui dit avoir perdu plus d'un million de francs CFA, épargnés pendant un an, dans une tontine en ligne : au moment de recevoir, l'administrateur n'a pas su lui dire où était l'argent.</p>
+</div>
+<ul class="plain">
+<li><strong>Le défaut d'un membre.</strong> Celui qui a reçu le pot en premier peut cesser de cotiser. Aucune appli ne supprime ce risque ; certaines promettent de le couvrir, ce qui reste à lire dans leurs conditions.</li>
+<li><strong>Les promesses de garantie.</strong> « Garantie à 100 % », « paiement certain » : ces formules figurent dans la présentation de plusieurs services. Ce sont des arguments commerciaux tant qu'on n'a pas vu qui garantit, et avec quoi.</li>
+<li><strong>Un service qui ferme ou change de mains.</strong> Le secteur bouge vite : AjoMoney a été rachetée. Savoir comment récupérer son argent si le service s'arrête.</li>
+<li><strong>Les fausses tontines.</strong> Une « tontine » ouverte à tous, qui promet un gain, n'en est pas une. Une vraie tontine ne rapporte rien : on reçoit ce qu'on a versé.</li>
+</ul>
+
+<h2 class="hi"><svg class="ico" aria-hidden="true" viewBox="0 0 48 48" fill="none" stroke="#111111" stroke-width="5" stroke-miterlimit="8"><path d="M17.5 34.5V28.5A13 13 0 1 1 30.5 28.5V34.5Z"/><path d="M17 42.5H31"/><circle cx="24" cy="18" r="4" fill="#E3A21A" stroke="none"/></svg><span>Notre lecture</span></h2>
+<p>Le numérique règle bien le problème du cahier : savoir qui a payé, rappeler les échéances, permettre de cotiser à distance. C'est un vrai progrès pour les groupes qui existent déjà, et pour les membres partis vivre ailleurs.</p>
+<p>Il ne règle pas le problème de la confiance, qui est le cœur de la tontine. Les outils les plus solides sont ceux qui laissent le groupe tel qu'il est et se contentent de l'équiper. Plus une appli propose de vous faire entrer dans un groupe d'inconnus, plus il faut lui demander des comptes.</p>
+
+</article>
+
+<aside>
+<section>
+<h2>En bref</h2>
+<p><strong>Rubrique :</strong> Innovation</p>
+<p><strong>Pour qui :</strong> les membres d'une tontine, et ceux qui veulent y rester en vivant à l'étranger</p>
+<p><strong>Pays cités :</strong> Cameroun, Kenya, Nigeria, Éthiopie, Tanzanie, Mozambique</p>
+<p><strong>Dernière vérification :</strong> 13 décembre 2026</p>
+</section>
+<section>
+<h2>Comment cette fiche est faite</h2>
+<p>Les informations viennent des pages des services et de la presse. Aucun service n'a payé pour y figurer et la fiche ne contient aucun lien rémunéré. Ce n'est pas un conseil financier.</p>
+</section>
+<section>
+<h2>Sources</h2>
+<ol>
+<li><a href="https://techxplore.com/news/2024-03-ancient-community-banking-digital-age.pdf">AFP, les tontines camerounaises passent au numérique, mars 2024</a></li>
+<li><a href="https://djangui.net/">Djangui, site de l'application</a></li>
+<li><a href="https://play.google.com/store/apps/details?id=com.tontine.balatchi.djangui&hl=fr">Djangui, fiche Google Play, mise à jour le 15 octobre 2026</a></li>
+<li><a href="https://safaricom.co.ke/media-center-landing/frequently-asked-questions/m-pesa-chama-account">Safaricom, M-PESA Chama Account</a></li>
+<li><a href="https://ke.kcbgroup.com/products/kcb-chama">KCB, KCB Chama</a></li>
+<li><a href="https://apps.apple.com/ie/app/chamasoft/id1489712788">Chamasoft, fiche App Store</a></li>
+<li><a href="https://vodafone.com/what-we-do/services/M-Pesa">Vodafone, présentation de M-PESA</a></li>
+<li><a href="https://apps.apple.com/in/app/ajomoney/id1587583677">AjoMoney, fiche App Store</a></li>
+<li><a href="https://techcabal.com/?p=192995">TechCabal, Rank et ses « Money Circles »</a></li>
+<li><a href="https://shega.co/news/equb-launches-a-digital-saving-platform">Shega, lancement de l'appli eQub, 8 mars 2021</a></li>
+<li><a href="https://addisfortune.news/?p=35707">Addis Fortune, Awash Bank s'associe à eQub, 18 août 2024</a></li>
+<li><a href="https://apps.apple.com/bb/app/digital-equb/id1592078361">Digital Equb, fiche App Store</a></li>
+</ol>
+</section>
+</aside>
+</div>
+</main>
+
+<footer>
+<span>Africonsul · Une publication Cheetah</span>
+<span>Guide indépendant · <a href="https://cheetahvinyl.com/">cheetahvinyl.com</a></span>
+</footer>
+
+</div>
+</body>
+</html>
