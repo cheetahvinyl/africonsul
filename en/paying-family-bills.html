@@ -8,6 +8,7 @@
 <meta property="og:title" content="Paying your family's bills from Europe">
 <meta property="og:description" content="Three ways to do it, the services that offer it, the pitfalls to avoid.">
 <meta property="og:type" content="article">
+<meta property="og:image" content="https://africonsul.com/images/factures.jpg">
 <meta property="og:url" content="https://africonsul.com/en/paying-family-bills">
 <link rel="canonical" href="https://africonsul.com/en/paying-family-bills">
 <link rel="alternate" hreflang="fr" href="https://africonsul.com/payer-facture-famille">
@@ -35,7 +36,11 @@ nav a:hover,.brand:hover{color:var(--link)}
 .lang{font-weight:600;border:1.5px solid var(--ink);padding:4px 9px !important;font-size:13px;align-self:center}
 .strip{display:grid;grid-template-columns:repeat(4,1fr);height:6px}
 .top{padding:56px 40px 40px;border-bottom:8px solid var(--ochre)}
-.top>*{max-width:860px}
+.top{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:28px 48px}
+.top>div{flex:1 1 420px;min-width:0;max-width:860px}
+.top figure{flex:0 1 300px;margin:0}
+.top img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%}
+@media (max-width:760px){.top figure{flex:1 1 100%}.top img{aspect-ratio:3/2;object-position:50% 38%}}
 .tag{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;background:var(--ochre);color:var(--ink);padding:4px 8px}
 h1{margin:18px 0 20px;font-size:clamp(28px,4.6vw,48px);line-height:1.05;text-wrap:balance}
 .meta{display:flex;flex-wrap:wrap;gap:4px 24px;font-size:14px;color:var(--muted)}
@@ -57,6 +62,12 @@ th{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute
 td:first-child{font-weight:600;white-space:nowrap}
 .st{display:inline-block;font-size:12px;font-weight:600;padding:2px 7px;white-space:nowrap}
 .ok{background:#E4EFE7;color:#143424}.off{background:#F6E1D9;color:#7A2A12}.chk{background:#F3E6C8;color:#5A4208}
+.pays{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:0 32px;margin:0 0 12px;border-top:2px solid var(--ink)}
+.pays section{padding:18px 0 14px;border-bottom:1px solid var(--line)}
+.pays h3{margin:0 0 10px;font-family:Archivo,"Arial Black",sans-serif;font-stretch:125%;font-weight:800;text-transform:uppercase;font-size:17px}
+.pays dl{margin:0;font-size:16.5px;line-height:1.5}
+.pays dt{font-family:Inter,sans-serif;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-top:10px}
+.pays dd{margin:2px 0 0}
 .note{font-family:Inter,sans-serif;font-size:14px;color:var(--muted);margin:0 0 18px}
 .warn{margin:24px 0;padding:20px 22px;background:var(--cream);border-left:8px solid var(--rust);font-size:17.5px}
 .warn p:last-child{margin:0}
@@ -93,9 +104,12 @@ footer a{color:var(--cream)}
 
 <main>
 <div class="top">
+<div>
 <span class="tag">Tech · Guide no. 1</span>
 <h1 class="display">Paying your family's bills from Europe</h1>
 <div class="meta"><span>Checked on 13 December 2026</span><span>8 min read</span><span>No paid links</span></div>
+</div>
+<figure><img src="/images/factures.jpg" width="500" height="750" alt="Seen from above: a seated person sorts paper bills in front of a laptop."></figure>
 </div>
 
 <div class="body">
@@ -125,6 +139,17 @@ footer a{color:var(--cream)}
 <p>This is the least elegant method and the safest. You send the amount to your relative's Wave or Orange Money account; they pay the bill from their phone. In Senegal, Wave advertises bill payments with no fee, and the mobile bank Djamo shows zero fees for Senelec, Woyofal, Sen'Eau and Canal+.</p>
 <p>You lose the certainty that the money goes to the bill. You can get it back easily: ask for a screenshot of the receipt these apps produce for every payment.</p>
 
+<h2>Country by country</h2>
+<p>Each country has its own tools. Here, in the same format, is what we could establish for six of them.</p>
+<div class="pays">
+<section><h3>Kenya</h3><dl><dt>Locally</dt><dd>Almost everything is paid through M-Pesa. Kenya Power uses two merchant numbers: 888880 for prepaid meters (with the meter number), 888888 for monthly bills (with the account number).</dd><dt>From Europe</dt><dd>Direct payment exists: NALA and LemFi let you pay into an M-Pesa merchant number.</dd><dt>Watch out for</dt><dd>Do not mix up Kenya Power's two numbers. The company asks customers to use only its official channels.</dd></dl></section>
+<section><h3>Nigeria</h3><dl><dt>Locally</dt><dd>Electricity depends on the distributor for the area, most often with a prepaid meter and tokens to key in.</dd><dt>From Europe</dt><dd>MonieWorld sells electricity tokens, TV subscriptions and exam PINs, but only from the UK. From the rest of Europe, we found no equivalent.</dd><dt>Watch out for</dt><dd>Check the exact distributor name and the meter number before paying.</dd></dl></section>
+<section><h3>Ethiopia</h3><dl><dt>Locally</dt><dd>The telebirr wallet, from Ethio Telecom, pays electricity (contract account number), water in several towns through Derash, TV and government fees.</dd><dt>From Europe</dt><dd>No direct payment found. Remitly sends to telebirr from several European countries; the state bank offers EthioDirect, and CBE Connect, launched in 2026, advertises bill payments.</dd><dt>Watch out for</dt><dd>A telebirr account does not work from abroad automatically: you have to ask the operator to enable it. Compare the amounts received in birr.</dd></dl></section>
+<section><h3>Senegal</h3><dl><dt>Locally</dt><dd>Wave, Orange Money and Djamo pay Senelec, the Woyofal prepaid meter and water (Sen'Eau), often with no fee.</dd><dt>From Europe</dt><dd>Libon sells Woyofal codes to pass on. Taptap Send's bill payment is paused; the app still sends to Wave and Orange Money.</dd><dt>Watch out for</dt><dd>A Woyofal code only works on the meter given at purchase.</dd></dl></section>
+<section><h3>Côte d'Ivoire</h3><dl><dt>Locally</dt><dd>Electricity (CIE) and water (SODECI) are paid through Orange Money, MTN MoMo, Moov Money and, since late 2023, Wave.</dd><dt>From Europe</dt><dd>No direct payment found. You send to your relative's mobile wallet, and they pay with the bill reference.</dd><dt>Watch out for</dt><dd>Fees vary by operator; Wave adds none, according to a guide that cites SODECI.</dd></dl></section>
+<section><h3>Mali</h3><dl><dt>Locally</dt><dd>Énergie du Mali has its own app, EDM Sarali, for Isago prepaid meter credit and bills; it accepts Wave.</dd><dt>From Europe</dt><dd>Libon sells Isago codes to pass on. Orange Money Europe sends to Mali.</dd><dt>Watch out for</dt><dd>This is the country for which we have the least verified information.</dd></dl></section>
+</div>
+
 <h2>The services, one by one</h2>
 <div class="tablewrap">
 <table>
@@ -145,17 +170,6 @@ footer a{color:var(--cream)}
 
 <p>Taptap Send deserves a note. The app, which sends to Senegal and Côte d'Ivoire among others, had the broadest feature on this list. Its help page, updated on 2 December 2026, says bill payments are temporarily unavailable while the service is improved. No return date is given.</p>
 <p>Other projects have been announced but cannot be verified yet, such as DigiTransfer, from the Congolese fintech DigiPay, presented as a way to pay a school or a supplier from Europe.</p>
-
-<h2>The case of Ethiopia</h2>
-<p>In Ethiopia, mobile payments run mostly through telebirr, the wallet of the state operator Ethio Telecom. From the app or the *127# code, people pay electricity (Ethiopian Electric Utility) with the contract account number, water in several towns through the Derash platform, the DStv subscription, and government fees such as the passport.</p>
-<p>As far as we know, no transfer app lets you pay these bills directly from Europe. There are three routes:</p>
-<ul class="plain">
-<li><strong>Send to your relative's telebirr wallet.</strong> Remitly offers it from France, Germany, Italy and other European countries; the money arrives in birr and your relative pays the bill from their phone. This is the third method in this guide, and the simplest one here.</li>
-<li><strong>Go through the state bank.</strong> The Commercial Bank of Ethiopia offers EthioDirect, an app for sending by Visa or Mastercard, with no sending fee according to the bank, to a bank account or a CBE Birr wallet.</li>
-<li><strong>CBE Connect, one to watch.</strong> Launched in January 2026 by the same bank with the fintech StarPay, this diaspora platform is presented as also handling bill payments, including electricity and water. We could not verify what actually works from Europe.</li>
-</ul>
-<p>One useful detail: telebirr's Google Play listing says a user abroad must email the operator to have access enabled. Keeping your own telebirr account from Europe is therefore not automatic.</p>
-<p>Finally, watch the exchange rate closely. The birr has moved a lot in recent years; compare the amount received in birr from one service to another before you send.</p>
 
 <h2>What to have at hand</h2>
 <ul class="plain">
@@ -187,7 +201,7 @@ footer a{color:var(--cream)}
 <h2>At a glance</h2>
 <p><strong>Section:</strong> Tech</p>
 <p><strong>For:</strong> anyone supporting a relative in Africa from Europe</p>
-<p><strong>Countries mentioned:</strong> Kenya, Nigeria, Ethiopia, Senegal, Mali, Côte d'Ivoire</p>
+<p><strong>Countries mentioned:</strong> Kenya, Nigeria, Ethiopia, Senegal, Côte d'Ivoire, Mali</p>
 <p><strong>Last checked:</strong> 13 December 2026</p>
 </section>
 <section>
@@ -212,6 +226,12 @@ footer a{color:var(--cream)}
 <li><a href="https://www.remitly.com/fr/en/providers-ethiopia/send-money-to-telebirr">Remitly, sending to telebirr from France</a></li>
 <li><a href="https://combanketh.et/ways-of-banking/cbe-ethio-direct">Commercial Bank of Ethiopia, EthioDirect</a></li>
 <li><a href="https://ecofinagency.com/news/2301-52229-ethiopia-s-cbe-launches-digital-platform-to-channel-diaspora-remittances">Ecofin Agency, launch of CBE Connect</a>, 23 January 2026</li>
+<li><a href="https://kplc.co.ke/faq/prepaid-meters">Kenya Power, prepaid meter FAQ</a></li>
+<li><a href="https://support.taptapsend.com/en/receiving-countries/how-can-i-send-money-to-senegal">Taptap Send, sending to Senegal</a></li>
+<li><a href="https://digitalmag.ci/wave-cote-divoire-integre-la-possibilite-de-payer-vos-factures-cie-et-sodeci/">Digital Mag, Wave and CIE and SODECI bills (in French)</a>, 19 December 2023</li>
+<li><a href="https://ibrahimkamara.com/blog/payer-facture-sodeci">Ibrahim Kamara, paying a SODECI bill (in French)</a>, 26 October 2026</li>
+<li><a href="https://apps.apple.com/be/app/edm-sarali/id6450127258">EDM Sarali, App Store listing</a></li>
+<li><a href="https://apps.apple.com/FR/app/id1294207961">Orange Money Europe, App Store listing</a></li>
 </ol>
 </section>
 </aside>
