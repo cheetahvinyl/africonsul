@@ -63,6 +63,7 @@ h2{margin:0 0 24px;font-size:20px}
 footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 32px;padding:24px 40px;background:var(--deep);color:var(--cream);font-size:14px}
 footer a{color:var(--cream)}
 @media (max-width:600px){header,.hero,section.list,.about,footer{padding-left:20px;padding-right:20px}.hero{padding-top:40px;padding-bottom:40px}}
+a.rub{color:inherit;text-decoration:none}a.rub:hover{filter:brightness(1.08)}a.rub:focus-visible{outline:3px solid #111;outline-offset:-6px}.rub em{font-style:normal;font-weight:700;margin-top:auto;text-decoration:underline;text-underline-offset:3px}.card[hidden],.filt[hidden]{display:none}.filt{margin:0 0 24px;font-weight:600}.filt a{color:inherit;text-decoration:underline;text-underline-offset:3px}
 </style>
 <script src="/consent.js" defer></script>
 </head>
@@ -106,13 +107,14 @@ footer a{color:var(--cream)}
 
 <section class="list" id="fiches" aria-labelledby="t-fiches">
 <h2 class="display" id="t-fiches">Nos fiches</h2>
+<p class="filt" id="filt" hidden>Rubrique : <strong id="filt-n"></strong> · <a href="#fiches" id="filt-x">Tout voir</a></p>
 <div class="cards">
 <article class="card"><i style="background:#E3A21A"></i><div class="label">Tech · Parue</div><h3><a href="/payer-facture-famille">Payer la facture de sa famille depuis l'Europe</a></h3><p class="serif">Électricité, scolarité, soins : régler une dépense au pays sans envoyer d'argent liquide.</p></article>
 <article class="card"><i style="background:#C4502A"></i><div class="label">Business · Parue</div><h3><a href="/envoyer-colis-afrique">Envoyer un colis en Afrique : les options</a></h3><p class="serif">Transporteur, groupage ou voyageur : ce que chaque formule implique.</p></article>
 <article class="card"><i style="background:#2F6F8F"></i><div class="label">Innovation · Parue</div><h3><a href="/tontine-numerique">La tontine devient numérique</a></h3><p class="serif">Une pratique ancienne, de nouveaux outils pour la tenir à distance.</p></article>
 <article class="card"><i style="background:#1C4630"></i><div class="label">Culture · Parue</div><h3><a href="/archives-musique-africaine">Où trouver les archives de la musique africaine</a></h3><p class="serif">Les bases et collections ouvertes au public, et ce qu'on y trouve.</p></article>
 <article class="card"><i style="background:#2F6F8F"></i><div class="label">Innovation · Parue</div><h3><a href="/internet-africain-a-qui">L'internet africain appartient à qui ?</a></h3><p class="serif">Câbles, satellites, opérateurs, centres de données, IA : qui possède quoi, pays par pays.</p></article>
-<article class="card"><i style="background:#C4502A"></i><div class="label">Business · Parue</div><h3><a href="/pourquoi-coupures-courant">Pourquoi les coupures de courant ?</a></h3><p class="serif">Les cinq causes de nos coupures, pays par pays, et ce qui les règle.</p></article>
+<article class="card"><i style="background:#C4502A"></i><div class="label">Business · Parue</div><h3><a href="/pourquoi-coupures-courant">Pourquoi les coupures de courant ?</a></h3><p class="serif">Les cinq causes des coupures, pays par pays, et ce qui les règle.</p></article>
 <article class="card"><i style="background:#C4502A"></i><div class="label">Business · Parue</div><h3><a href="/electricite-afrique-etat-des-lieux">L'électricité en Afrique : l'état des lieux</a></h3><p class="serif">Qui a le courant, d'où il vient, ce que change le solaire, qui paie.</p></article>
 <article class="card"><i style="background:#1C4630"></i><div class="label">Culture · Parue</div><h3><a href="/mode-futur-africain">Mode : un futur africain ?</a></h3><p class="serif">Coton, fripe, usines, créateurs : où en est la mode africaine, pays par pays.</p></article>
 <article class="card"><i style="background:#C4502A"></i><div class="label">Business · Parue</div><h3><a href="/immobilier-combien-pour-se-lancer">Immobilier : combien faut-il pour se lancer ?</a></h3><p class="serif">Prix repères, seuils légaux et frais, pays par pays, avec la nature de chaque chiffre.</p></article>
@@ -120,10 +122,10 @@ footer a{color:var(--cream)}
 </section>
 
 <section class="rubs" id="rubriques" aria-label="Les quatre rubriques">
-<div class="rub" style="background:#E3A21A;color:#111111"><strong class="display">Tech</strong><span>Une appli ou un service, et comment s'en servir.</span></div>
-<div class="rub" style="background:#C4502A;color:#FFFFFF"><strong class="display">Business</strong><span>Une entreprise, son idée, ce qui marche ou non.</span></div>
-<div class="rub" style="background:#2F6F8F;color:#FFFFFF"><strong class="display">Innovation</strong><span>Une solution née sur le continent pour un problème local.</span></div>
-<div class="rub" style="background:#1C4630;color:#F3E6C8"><strong class="display">Culture</strong><span>Design, mode, cinéma, lieux. La musique est chez Cheetah Vinyl.</span></div>
+<a class="rub" href="#fiches" data-rub="Tech" style="background:#E3A21A;color:#111111"><strong class="display">Tech</strong><span>Une appli ou un service, et comment s'en servir.</span><em>Voir les fiches →</em></a>
+<a class="rub" href="#fiches" data-rub="Business" style="background:#C4502A;color:#FFFFFF"><strong class="display">Business</strong><span>Une entreprise, son idée, ce qui marche ou non.</span><em>Voir les fiches →</em></a>
+<a class="rub" href="#fiches" data-rub="Innovation" style="background:#2F6F8F;color:#FFFFFF"><strong class="display">Innovation</strong><span>Une solution née sur le continent pour un problème local.</span><em>Voir les fiches →</em></a>
+<a class="rub" href="#fiches" data-rub="Culture" style="background:#1C4630;color:#F3E6C8"><strong class="display">Culture</strong><span>Design, mode, cinéma, lieux. La musique est chez Cheetah Vinyl.</span><em>Voir les fiches →</em></a>
 </section>
 
 <section class="about" id="apropos">
@@ -142,5 +144,13 @@ footer a{color:var(--cream)}
 </footer>
 
 </div>
+<script>
+(function(){var cards=[].slice.call(document.querySelectorAll('#fiches .card')),bar=document.getElementById('filt'),n=document.getElementById('filt-n'),rubs=[].slice.call(document.querySelectorAll('a.rub'));
+function show(r){cards.forEach(function(c){var k=c.querySelector('.label').textContent.split(' \u00b7 ')[0];c.hidden=!!r&&k!==r});if(r){n.textContent=r;bar.hidden=false}else{bar.hidden=true}try{history.replaceState(null,'',r?'#'+r.toLowerCase():'#fiches')}catch(e){}}
+rubs.forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();show(a.getAttribute('data-rub'));document.getElementById('fiches').scrollIntoView({behavior:'smooth'})})});
+document.getElementById('filt-x').addEventListener('click',function(e){e.preventDefault();show('')});
+function fromHash(){var h=location.hash.slice(1).toLowerCase(),m=rubs.filter(function(a){return a.getAttribute('data-rub').toLowerCase()===h})[0];if(m){show(m.getAttribute('data-rub'))}}
+fromHash();window.addEventListener('hashchange',fromHash);})();
+</script>
 </body>
 </html>
