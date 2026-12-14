@@ -88,6 +88,17 @@ footer a{color:var(--cream)}
 @media (max-width:600px){header,.top,.body,footer{padding-left:20px;padding-right:20px}.top{padding-top:36px}article{font-size:18px}}
 .top{border-bottom-color:var(--green)}
 .tag{background:var(--green);color:#fff}
+.next{padding:48px 40px 72px;border-top:8px solid var(--line);background:#FAF5E8}
+.next h2{margin:0 0 20px;font-family:Archivo,"Arial Black",sans-serif;font-stretch:125%;font-weight:900;text-transform:uppercase;font-size:22px;line-height:1.15}
+.nx{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px;max-width:1100px}
+.nc{display:flex;flex-direction:column;gap:10px;text-decoration:none;color:var(--ink)}
+.nc img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border:1.5px solid var(--ink)}
+.nc .tg{align-self:flex-start;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:3px 7px;color:#fff}
+.nc .tg.Tech{background:var(--ochre);color:var(--ink)}.nc .tg.Business{background:var(--rust)}.nc .tg.Innovation{background:var(--blue)}.nc .tg.Culture{background:var(--green)}
+.nc strong{font-family:Archivo,"Arial Black",sans-serif;font-weight:800;font-size:18px;line-height:1.2}
+.nc:hover strong,.nc:focus-visible strong{text-decoration:underline;text-underline-offset:3px}
+.next .all{margin:28px 0 0;font-weight:600}.next .all a{color:var(--link)}
+@media (max-width:600px){.next{padding:36px 20px 56px}}
 </style>
 <script src="/consent.js" defer></script>
 </head>
@@ -266,6 +277,15 @@ footer a{color:var(--cream)}
 </section>
 </aside>
 </div>
+<section class="next" aria-labelledby="next-t">
+<h2 id="next-t">Read next</h2>
+<div class="nx">
+<a class="nc" href="/en/fashion-african-future"><img src="/images/mode-illustration.jpg?v=2" width="1344" height="756" loading="lazy" alt=""><span class="tg Culture">Culture</span><strong>Fashion: an African future?</strong></a>
+<a class="nc" href="/en/who-owns-african-internet"><img src="/images/internet-illustration.jpg" width="1344" height="756" loading="lazy" alt=""><span class="tg Innovation">Innovation</span><strong>Who owns the African internet?</strong></a>
+<a class="nc" href="/en/digital-tontine"><img src="/images/tontine-illustration.jpg?v=2" width="1344" height="756" loading="lazy" alt=""><span class="tg Innovation">Innovation</span><strong>The tontine goes digital</strong></a>
+</div>
+<p class="all"><a href="/en/#fiches">See all the guides →</a></p>
+</section>
 </main>
 
 <footer>
