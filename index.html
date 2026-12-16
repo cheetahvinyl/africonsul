@@ -95,6 +95,37 @@ section.bk{display:flex;flex-wrap:wrap;align-items:center;gap:40px 64px;padding:
 .feat-txt p{margin:0 0 22px;font-size:19px;line-height:1.5}
 .feat-btn{display:inline-block;padding:14px 22px;background:var(--ink);color:var(--cream);font-weight:700;font-size:16px;text-decoration:none;border:2px solid var(--ink)}.feat-btn:hover{background:var(--rust);border-color:var(--rust)}
 @media (max-width:600px){.feat{padding:28px 20px}.feat-img img{box-shadow:5px 5px 0 var(--ink)}.feat-txt p{font-size:17px}}
+
+.hero2{display:flex;flex-wrap:wrap;align-items:center;gap:40px 56px;max-width:1200px;margin:0 auto;padding:56px 40px 52px}
+.h2-l{flex:1 1 440px;min-width:0}
+.hero2 h1{margin:18px 0 20px;font-size:clamp(32px,4.6vw,46px);line-height:1.06}
+.hero2 mark{background:var(--ochre);color:var(--ink);padding:0 .15em}
+.hero2 .lede{font-size:20px;max-width:34em;margin:0 0 26px}
+.h2-btns{display:flex;flex-wrap:wrap;gap:16px;margin-bottom:30px}.h2-btns .btnb{margin:0}
+.btno{display:inline-block;padding:15px 24px;background:#fff;color:var(--ink);font-weight:700;font-size:17px;text-decoration:none;border:2px solid var(--ink);transition:transform .15s}
+.btno:hover{background:var(--ink);color:#fff;transform:translate(-2px,-2px)}
+.proof{display:flex;flex-wrap:wrap;gap:16px 30px;border-top:2px solid var(--ink);padding-top:16px;margin:0}
+.proof b{display:block;font-size:34px;line-height:1}.proof span{display:block;font-size:12px;font-weight:600;margin-top:6px}
+.h2-card{flex:1 1 400px;min-width:0;background:var(--cream);border-top:5px solid var(--rust);padding:18px;box-shadow:8px 8px 0 var(--ink);display:flex;flex-direction:column;gap:14px;transition:transform .18s,box-shadow .18s}
+.h2-card:hover{transform:translate(-2px,-2px);box-shadow:10px 10px 0 var(--ink)}
+.h2-card img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border:2px solid var(--ink)}
+.h2-card .tag{background:var(--rust);align-self:flex-start}
+.h2-card h2{margin:0;font-size:clamp(18px,2.2vw,22px);line-height:1.15}.h2-card h2 a{color:var(--ink);text-decoration:none}
+.h2-card .more{font-size:13px;font-weight:600;color:var(--link);text-decoration:none}
+.mqw{background:var(--deep);overflow:hidden;padding:16px 0}
+.mq{display:flex;gap:44px;width:max-content;animation:mq 46s linear infinite}
+.mqw:hover .mq{animation-play-state:paused}
+.mq .fl{display:flex;align-items:center;gap:10px;flex:none;color:var(--cream);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
+.mq .fl img{width:28px;height:21px;display:block;border:1px solid rgba(243,230,200,.4)}
+@keyframes mq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.mq{animation:none}.mqw{overflow-x:auto}}
+.how{max-width:1200px;margin:0 auto;padding:56px 40px 20px}
+.how-h{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:12px 24px;margin-bottom:28px}.how-h h2{margin:0;font-size:clamp(22px,3vw,28px)}
+.how-h a{font-size:14px;font-weight:700;color:var(--link)}
+.how-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:32px}
+.how-g>div{border-top:4px solid var(--ochre);padding-top:18px}.how-g>div:nth-child(2){border-color:var(--rust)}.how-g>div:nth-child(3){border-color:var(--green)}
+.how-g svg{display:block;margin-bottom:10px}.how-g h3{margin:0 0 8px;font-size:17px}.how-g p{margin:0;font-size:16px;line-height:1.5}
+@media (max-width:600px){.hero2{padding:36px 20px 40px}.h2-card{box-shadow:5px 5px 0 var(--ink);padding:14px}.how{padding:40px 20px 12px}}
 </style>
 <script src="/consent.js" defer></script>
 <script data-goatcounter="https://africonsul.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
@@ -120,36 +151,27 @@ section.bk{display:flex;flex-wrap:wrap;align-items:center;gap:40px 64px;padding:
 <div class="strip" aria-hidden="true"><div style="background:#E3A21A"></div><div style="background:#C4502A"></div><div style="background:#1C4630"></div><div style="background:#2F6F8F"></div></div>
 
 <main>
-<section class="hero">
-<div>
-<span class="tag">Treize fiches en ligne</span>
-<h1 class="display">Le guide de l'Afrique qui invente</h1>
+<section class="hero2" aria-labelledby="h1">
+<div class="h2-l">
+<span class="tag">Tech · Culture · Business · Innovation</span>
+<h1 class="display" id="h1">Le guide de l'Afrique qui <mark>invente</mark></h1>
+<p class="lede serif">Ce qui se crée sur le continent, et comment s'en servir : applis, entreprises, idées, créations. Des fiches courtes, sourcées, sans jargon.</p>
+<div class="h2-btns"><a class="btnb" href="#fiches" data-goatcounter-click="hero-fiches">Lire les fiches</a><a class="btno" href="/livre" data-goatcounter-click="livre-hero">Découvrir le livre</a></div>
+<div class="proof"><div><b class="display">13</b><span>fiches en ligne</span></div><div><b class="display">14</b><span>pays de référence</span></div><div><b class="display">FR · EN</b><span>chaque fiche, deux langues</span></div></div>
 </div>
-<div class="cover" aria-hidden="true">
-<svg width="72" height="72" viewBox="0 0 160 160"><path d="M22 146 L80 22 L138 146" fill="none" stroke="#111111" stroke-width="28" stroke-miterlimit="8"/><circle cx="80" cy="120" r="16" fill="#FFFFFF"/></svg>
-<b class="display">N°&nbsp;0</b>
-</div>
-<div>
-<p class="lede serif">Ce qui se crée en Afrique, et comment s'en servir. Des fiches courtes sur les applis, les entreprises, les idées et les créations du continent, écrites sans jargon.</p>
-<a class="btnb" href="/livre" data-goatcounter-click="livre-hero">Découvrir le livre</a>
-<dl>
-<div><dt class="label">Rubriques</dt><dd>Quatre</dd></div>
-<div><dt class="label">Format</dt><dd>Fiches</dd></div>
-<div><dt class="label">Statut</dt><dd>13 fiches parues</dd></div>
-</dl>
+<div class="h2-card">
+<a href="/femmes-business-afrique" data-goatcounter-click="une-fiche13"><img src="/images/femmes-business-photo.jpg?v=2" width="1344" height="756" alt="Illustration : cinq personnes africaines côte à côte devant une ville qui se construit, une commerçante âgée avec un plan, une couturière à son étal avec une tablette, une cheffe d'entreprise avec son téléphone, un jeune homme qui prend des notes et une dirigeante qui présente une tablette, sous un grand soleil ocre"></a>
+<span class="tag">À la une · Business · Fiche n° 13</span>
+<h2 class="display" id="feat-t"><a href="/femmes-business-afrique">Femmes et business en Afrique : comment elles ouvrent la voie</a></h2>
+<a class="more" href="/femmes-business-afrique" data-goatcounter-click="une-fiche13-btn">Lecture : 8 minutes →</a>
 </div>
 </section>
 
-<section class="feat" aria-labelledby="feat-t">
-<div class="feat-in">
-<a class="feat-img" href="/femmes-business-afrique" data-goatcounter-click="une-fiche13"><img src="/images/femmes-business-photo.jpg?v=2" width="1344" height="756" alt="Illustration : cinq personnes africaines côte à côte devant une ville qui se construit, une commerçante âgée avec un plan, une couturière à son étal avec une tablette, une cheffe d'entreprise avec son téléphone, un jeune homme qui prend des notes et une dirigeante qui présente une tablette, sous un grand soleil ocre"></a>
-<div class="feat-txt">
-<span class="tag">À la une · Business · Fiche n° 13</span>
-<h2 class="display" id="feat-t"><a href="/femmes-business-afrique">Femmes et business en Afrique : comment elles ouvrent la voie</a></h2>
-<p class="serif">Chiffres sourcés, cinq parcours dans cinq pays, l'Afrique du Nord et les dirigeantes des plus grands groupes : ce que font les femmes en affaires, et ce qui leur manque encore.</p>
-<a class="feat-btn" href="/femmes-business-afrique" data-goatcounter-click="une-fiche13-btn">Lire la fiche →</a>
-</div>
-</div>
+<div class="mqw" role="img" aria-label="Les 14 pays de référence"><div class="mq"><span class="fl"><img src="/images/flags/za.svg" width="28" height="21" alt=""><b>Afrique du Sud</b></span><span class="fl"><img src="/images/flags/dz.svg" width="28" height="21" alt=""><b>Algérie</b></span><span class="fl"><img src="/images/flags/ci.svg" width="28" height="21" alt=""><b>Côte d'Ivoire</b></span><span class="fl"><img src="/images/flags/et.svg" width="28" height="21" alt=""><b>Éthiopie</b></span><span class="fl"><img src="/images/flags/gh.svg" width="28" height="21" alt=""><b>Ghana</b></span><span class="fl"><img src="/images/flags/ke.svg" width="28" height="21" alt=""><b>Kenya</b></span><span class="fl"><img src="/images/flags/ml.svg" width="28" height="21" alt=""><b>Mali</b></span><span class="fl"><img src="/images/flags/ma.svg" width="28" height="21" alt=""><b>Maroc</b></span><span class="fl"><img src="/images/flags/ng.svg" width="28" height="21" alt=""><b>Nigeria</b></span><span class="fl"><img src="/images/flags/cd.svg" width="28" height="21" alt=""><b>RD Congo</b></span><span class="fl"><img src="/images/flags/rw.svg" width="28" height="21" alt=""><b>Rwanda</b></span><span class="fl"><img src="/images/flags/sn.svg" width="28" height="21" alt=""><b>Sénégal</b></span><span class="fl"><img src="/images/flags/tz.svg" width="28" height="21" alt=""><b>Tanzanie</b></span><span class="fl"><img src="/images/flags/tn.svg" width="28" height="21" alt=""><b>Tunisie</b></span><span class="fl" aria-hidden="true"><img src="/images/flags/za.svg" width="28" height="21" alt=""><b>Afrique du Sud</b></span><span class="fl" aria-hidden="true"><img src="/images/flags/dz.svg" width="28" height="21" alt=""><b>Algérie</b></span><span class="fl" aria-hidden="true"><img src="/images/flags/ci.svg" width="28" height="21" alt=""><b>Côte d'Ivoire</b></span><span class="fl" aria-hidden="true"><img src="/images/flags/et.svg" width="28" height="21" alt=""><b>Éthiopie</b></span><span class="fl" aria-hidden="true"><img src="/images/flags/gh.svg" width="28" height="21" alt=""><b>Ghana</b></span><span class="fl" aria-hidden="true"><img src="/images/flags/ke.svg" width="28" height="21" alt=""><b>Kenya</b></span><span class="fl" aria-hidden="true"><img src="/images/flags/ml.svg" width="28" height="21" alt=""><b>Mali</b></span><span class="fl" aria-hidden="true"><img src="/images/flags/ma.svg" width="28" height="21" alt=""><b>Maroc</b></span><span class="fl" aria-hidden="true"><img src="/images/flags/ng.svg" width="28" height="21" alt=""><b>Nigeria</b></span><span class="fl" aria-hidden="true"><img src="/images/flags/cd.svg" width="28" height="21" alt=""><b>RD Congo</b></span><span class="fl" aria-hidden="true"><img src="/images/flags/rw.svg" width="28" height="21" alt=""><b>Rwanda</b></span><span class="fl" aria-hidden="true"><img src="/images/flags/sn.svg" width="28" height="21" alt=""><b>Sénégal</b></span><span class="fl" aria-hidden="true"><img src="/images/flags/tz.svg" width="28" height="21" alt=""><b>Tanzanie</b></span><span class="fl" aria-hidden="true"><img src="/images/flags/tn.svg" width="28" height="21" alt=""><b>Tunisie</b></span></div></div>
+
+<section class="how" aria-labelledby="how-t">
+<div class="how-h"><h2 class="display" id="how-t">Comment c'est fait</h2><a href="#apropos">Voir la méthode →</a></div>
+<div class="how-g"><div><svg viewBox="0 0 48 48" width="34" height="34" aria-hidden="true" fill="none" stroke="#111111" stroke-width="5" stroke-miterlimit="8"><path d="M10 6H30L38 14V42H10Z"/><circle cx="24" cy="30" r="4" fill="#E3A21A" stroke="none"/></svg><h3 class="display">Chaque chiffre a sa source</h3><p class="serif">Le lien et l'année sont indiqués. Ce qui n'a pas pu être vérifié est dit.</p></div><div><svg viewBox="0 0 48 48" width="34" height="34" aria-hidden="true" fill="none" stroke="#111111" stroke-width="5" stroke-miterlimit="8"><path d="M6 10H42V42H6Z"/><path d="M6 20H42"/><circle cx="24" cy="31" r="4" fill="#E3A21A" stroke="none"/></svg><h3 class="display">Chaque fiche est datée</h3><p class="serif">La date de vérification s'affiche en tête de page, et les fiches sont mises à jour.</p></div><div><svg viewBox="0 0 48 48" width="34" height="34" aria-hidden="true" fill="none" stroke="#111111" stroke-width="5" stroke-miterlimit="8"><path d="M24 4V44"/><path d="M4 24H44"/><circle cx="24" cy="24" r="5" fill="#E3A21A" stroke="none"/></svg><h3 class="display">Un regard africain</h3><p class="serif">Écrit depuis le continent, avec les sources africaines en premier.</p></div></div>
 </section>
 
 <section class="list" id="fiches" aria-labelledby="t-fiches">
