@@ -39,8 +39,8 @@ a{color:inherit}
 .serif{font-family:"Source Serif 4",Georgia,serif}
 .label{font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 32px;padding:20px 40px}
-.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
-.brand span{font-size:22px}
+.brand{display:inline-flex;align-items:center;background:#E3A21A;border-radius:999px;padding:11px 20px;text-decoration:none}.brand img{display:block;height:20px;width:auto}
+
 nav{display:flex;flex-wrap:wrap;gap:4px 24px;font-weight:500}
 nav a{padding:12px 0;text-decoration:none}
 nav a:hover,.brand:hover{color:var(--link)}
@@ -130,10 +130,7 @@ nav a.navbook{background:var(--ochre);padding:12px 14px;font-weight:700;margin-l
 <div class="wrap">
 
 <header>
-<a class="brand" href="/en/" aria-label="Africonsul, home">
-<svg aria-hidden="true" width="34" height="34" viewBox="0 0 160 160"><path d="M22 146 L80 22 L138 146" fill="none" stroke="#111111" stroke-width="28" stroke-miterlimit="8"/><circle cx="80" cy="120" r="16" fill="#E3A21A"/></svg>
-<span class="display">Africonsul</span>
-</a>
+<a class="brand" href="/en/" aria-label="Africonsul, home"><img src="/images/logo-africonsul.png" alt="Africonsul" width="1079" height="134"></a>
 <nav aria-label="Navigation">
 <a href="/en/#rubriques">Sections</a>
 <a href="/en/#fiches">Guides</a>
