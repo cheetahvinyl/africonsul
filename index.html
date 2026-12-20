@@ -139,13 +139,29 @@ section.bk{display:flex;flex-wrap:wrap;align-items:center;gap:40px 64px;padding:
 .how-g>div{border-top:4px solid var(--ochre);padding-top:18px}.how-g>div:nth-child(2){border-color:var(--rust)}.how-g>div:nth-child(3){border-color:var(--green)}
 .how-g svg{display:block;margin-bottom:10px}.how-g h3{margin:0 0 8px;font-size:17px}.how-g p{margin:0;font-size:16px;line-height:1.5}
 @media (max-width:600px){.hero2{padding:36px 20px 40px}.h2-card{box-shadow:5px 5px 0 var(--ink);padding:14px}.how{padding:40px 20px 12px}}
-section.list h2{font-size:clamp(22px,3vw,28px);margin-bottom:28px}</style>
+section.list h2{font-size:clamp(22px,3vw,28px);margin-bottom:28px}
+.dstrip{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 24px;padding:10px 40px;border-top:1px solid var(--ink);border-bottom:1px solid #d9d9d9;font-size:13px;color:var(--muted)}
+.dstrip h1{margin:0;font-family:Inter,system-ui,sans-serif;font-size:13px;font-weight:600;letter-spacing:.02em;text-transform:none;color:var(--ink)}
+.front{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr) minmax(0,1fr);padding:0 40px}
+.fcol{padding:28px 24px}.fcol:first-child{padding-left:0;border-right:1px solid #d9d9d9}.fcol:last-child{padding-right:0;border-left:1px solid #d9d9d9}
+.fcol .label{margin:0 0 14px;display:block}
+.fi{display:block;text-decoration:none;padding:0 0 16px;margin:0 0 16px;border-bottom:1px solid #e6e6e6}.fi:last-child{border-bottom:0;margin-bottom:0}
+.fi b{display:block;font-family:"Source Serif 4",Georgia,serif;font-size:18px;line-height:1.25;font-weight:400;color:var(--ink)}.fi:hover b{color:var(--link)}
+.fi span{display:block;margin-top:5px;font-size:12px;color:var(--muted)}
+.fi em{font-style:normal;font-weight:600;color:var(--ink);margin-right:6px}
+.flead a.fimg{display:block}.flead img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.flead .kick{display:block;margin:16px 0 8px;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--rust)}
+.flead h2{margin:0 0 10px;font-family:"Source Serif 4",Georgia,serif;font-weight:400;text-transform:none;letter-spacing:0;font-size:clamp(26px,3vw,36px);line-height:1.15;text-wrap:balance}.flead h2 a{color:var(--ink);text-decoration:none}.flead h2 a:hover{color:var(--link)}
+.flead p{margin:0 0 10px;font-size:18px;line-height:1.5;color:#333}
+.flead .meta{font-size:13px;color:var(--muted)}
+.fcol ol{list-style:none;margin:0;padding:0;counter-reset:n}.fcol ol .fi{counter-increment:n;position:relative;padding-left:30px}.fcol ol .fi::before{content:counter(n);position:absolute;left:0;top:0;font-weight:600;color:var(--muted);font-size:16px}
+@media (max-width:900px){.front{grid-template-columns:1fr;padding:0 20px}.flead{order:-1;padding:24px 0}.fcol,.fcol:first-child,.fcol:last-child{padding:20px 0;border:0;border-top:1px solid #d9d9d9}.dstrip{padding:10px 20px}}
+</style>
 <script src="/consent.js" defer></script>
 <script data-goatcounter="https://africonsul.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://africonsul.com/#organization","name":"Africonsul","url":"https://africonsul.com/","logo":{"@type":"ImageObject","url":"https://africonsul.com/images/logo-512.png?v=2","width":512,"height":512},"email":"contact@africonsul.com"},{"@type":"WebSite","@id":"https://africonsul.com/#website","name":"Africonsul","url":"https://africonsul.com/","description":"Tech, business, innovation, culture : ce qui se crée en Afrique, et comment s'en servir.","inLanguage":"fr","publisher":{"@id":"https://africonsul.com/#organization"}}]}</script>
 </head>
 <body>
-<a class="hat" href="/livre" data-goatcounter-click="livre-bandeau"><b>Nouveau</b> Le livre pour lancer son business en Afrique · 14 pays <u>Découvrir →</u></a>
 <div class="wrap">
 
 <header>
@@ -162,20 +178,11 @@ section.list h2{font-size:clamp(22px,3vw,28px);margin-bottom:28px}</style>
 <div class="strip" aria-hidden="true"><div style="background:#E3A21A"></div><div style="background:#C4502A"></div><div style="background:#1C4630"></div><div style="background:#2F6F8F"></div></div>
 
 <main>
-<section class="hero2" aria-labelledby="h1">
-<div class="h2-l">
-<span class="tag">Tech · Culture · Business · Innovation</span>
-<h1 class="display" id="h1">Le guide de l'Afrique qui <mark>invente</mark></h1>
-<p class="lede serif">Ce qui se crée sur le continent, et comment s'en servir : applis, entreprises, idées, créations. Des fiches courtes, sourcées, sans jargon.</p>
-<div class="h2-btns"><a class="btnb" href="#fiches" data-goatcounter-click="hero-fiches">Lire les fiches</a><a class="btno" href="/livre" data-goatcounter-click="livre-hero">Découvrir le livre</a></div>
-<div class="proof"><div><b class="display">18</b><span>fiches en ligne</span></div><div><b class="display">14</b><span>pays de référence</span></div><div><b class="display">FR · EN</b><span>chaque fiche, deux langues</span></div></div>
-</div>
-<div class="h2-card">
-<a href="/travailler-depuis-afrique-entreprises-occidentales" data-goatcounter-click="une-fiche18"><img src="/images/travailler-illustration.jpg?v=1" width="1344" height="756" alt="Illustration : un ordinateur portable sur un bureau devant une ville, une flèche pointillée vers un globe, un immeuble de bureaux, un bouclier avec une coche, une horloge et un contrat."></a>
-<span class="tag">À la une · Business · Fiche n° 18</span>
-<h2 class="display" id="feat-t"><a href="/travailler-depuis-afrique-entreprises-occidentales">Travailler depuis l'Afrique pour des entreprises occidentales : le mode d'emploi</a></h2>
-<a class="more" href="/travailler-depuis-afrique-entreprises-occidentales" data-goatcounter-click="une-fiche18-btn">Lecture : 12 minutes →</a>
-</div>
+<div class="dstrip"><h1>Le guide de l'Afrique qui invente</h1><span>Lundi 21 décembre 2026</span><span>Mise à jour : 21 décembre 2026, 00:25</span></div>
+<section class="front" aria-label="À la une">
+<div class="fcol"><span class="label">Aussi cette semaine</span><a class="fi" href="/investir-afrique-cinq-secteurs"><b>Investir en Afrique : cinq secteurs à suivre</b><span><em>Business</em>14 min</span></a><a class="fi" href="/can-2027-cout-stades"><b>CAN 2027 : ce que coûtent les stades de l'Afrique de l'Est</b><span><em>Business</em>8 min</span></a><a class="fi" href="/cuisine-business-kenya"><b>Cuisiner pour vendre au Kenya : ce qui marche, ce qui ferme</b><span><em>Business</em>8 min</span></a></div>
+<div class="fcol flead"><a class="fimg" href="/travailler-depuis-afrique-entreprises-occidentales" data-goatcounter-click="une-fiche18"><img src="/images/travailler-illustration.jpg?v=1" width="1344" height="756" alt="Illustration : un ordinateur portable sur un bureau devant une ville, une flèche pointillée vers un globe, un immeuble de bureaux, un bouclier avec une coche, une horloge et un contrat."></a><span class="kick">À la une · Business · Fiche n° 18</span><h2 id="feat-t"><a href="/travailler-depuis-afrique-entreprises-occidentales">Travailler depuis l'Afrique pour des entreprises occidentales : le mode d'emploi</a></h2><p>Plateformes, métiers, paiement, fuseaux horaires : ce qui est ouvert, ce qui est fermé, pays par pays.</p><span class="meta">Lecture : 12 minutes · Mise à jour : 20 décembre 2026</span></div>
+<div class="fcol"><span class="label">À lire aussi</span><ol><a class="fi" href="/payer-facture-famille"><b>Payer la facture de sa famille depuis l'Europe</b><span><em>Tech</em>10 min</span></a><a class="fi" href="/tontine-numerique"><b>La tontine devient numérique</b><span><em>Innovation</em>9 min</span></a><a class="fi" href="/pourquoi-coupures-courant"><b>Pourquoi les coupures de courant ?</b><span><em>Business</em>10 min</span></a><a class="fi" href="/envoyer-colis-afrique"><b>Envoyer un colis en Afrique : les options</b><span><em>Business</em>9 min</span></a></ol></div>
 </section>
 
 <div class="mqw" role="img" aria-label="Les 14 pays de référence"><div class="mq"><span class="fl"><img src="/images/flags/za.svg" width="28" height="21" alt=""><b>Afrique du Sud</b></span><span class="fl"><img src="/images/flags/dz.svg" width="28" height="21" alt=""><b>Algérie</b></span><span class="fl"><img src="/images/flags/ci.svg" width="28" height="21" alt=""><b>Côte d'Ivoire</b></span><span class="fl"><img src="/images/flags/et.svg" width="28" height="21" alt=""><b>Éthiopie</b></span><span class="fl"><img src="/images/flags/gh.svg" width="28" height="21" alt=""><b>Ghana</b></span><span class="fl"><img src="/images/flags/ke.svg" width="28" height="21" alt=""><b>Kenya</b></span><span class="fl"><img src="/images/flags/ml.svg" width="28" height="21" alt=""><b>Mali</b></span><span class="fl"><img src="/images/flags/ma.svg" width="28" height="21" alt=""><b>Maroc</b></span><span class="fl"><img src="/images/flags/ng.svg" width="28" height="21" alt=""><b>Nigeria</b></span><span class="fl"><img src="/images/flags/cd.svg" width="28" height="21" alt=""><b>RD Congo</b></span><span class="fl"><img src="/images/flags/rw.svg" width="28" height="21" alt=""><b>Rwanda</b></span><span class="fl"><img src="/images/flags/sn.svg" width="28" height="21" alt=""><b>Sénégal</b></span><span class="fl"><img src="/images/flags/tz.svg" width="28" height="21" alt=""><b>Tanzanie</b></span><span class="fl"><img src="/images/flags/tn.svg" width="28" height="21" alt=""><b>Tunisie</b></span><span class="fl" aria-hidden="true"><img src="/images/flags/za.svg" width="28" height="21" alt=""><b>Afrique du Sud</b></span><span class="fl" aria-hidden="true"><img src="/images/flags/dz.svg" width="28" height="21" alt=""><b>Algérie</b></span><span class="fl" aria-hidden="true"><img src="/images/flags/ci.svg" width="28" height="21" alt=""><b>Côte d'Ivoire</b></span><span class="fl" aria-hidden="true"><img src="/images/flags/et.svg" width="28" height="21" alt=""><b>Éthiopie</b></span><span class="fl" aria-hidden="true"><img src="/images/flags/gh.svg" width="28" height="21" alt=""><b>Ghana</b></span><span class="fl" aria-hidden="true"><img src="/images/flags/ke.svg" width="28" height="21" alt=""><b>Kenya</b></span><span class="fl" aria-hidden="true"><img src="/images/flags/ml.svg" width="28" height="21" alt=""><b>Mali</b></span><span class="fl" aria-hidden="true"><img src="/images/flags/ma.svg" width="28" height="21" alt=""><b>Maroc</b></span><span class="fl" aria-hidden="true"><img src="/images/flags/ng.svg" width="28" height="21" alt=""><b>Nigeria</b></span><span class="fl" aria-hidden="true"><img src="/images/flags/cd.svg" width="28" height="21" alt=""><b>RD Congo</b></span><span class="fl" aria-hidden="true"><img src="/images/flags/rw.svg" width="28" height="21" alt=""><b>Rwanda</b></span><span class="fl" aria-hidden="true"><img src="/images/flags/sn.svg" width="28" height="21" alt=""><b>Sénégal</b></span><span class="fl" aria-hidden="true"><img src="/images/flags/tz.svg" width="28" height="21" alt=""><b>Tanzanie</b></span><span class="fl" aria-hidden="true"><img src="/images/flags/tn.svg" width="28" height="21" alt=""><b>Tunisie</b></span></div></div>
